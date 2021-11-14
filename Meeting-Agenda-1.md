@@ -1,6 +1,6 @@
 Date/Location: 13August2021 at 11:30 in SAC203 
 
-**Information Updates/Reminders **
+# Information Updates/Reminders
 
 ============================= 
 * The next 6-8 weeks, we are going to work on a project.
