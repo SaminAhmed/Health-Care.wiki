@@ -1,4 +1,4 @@
-Date/Location: 13August2021 at 11:30 in SAC203 
+Date/Location: 13-November-2021, Google meet 
 
 **Information Updates/Reminders**
 
