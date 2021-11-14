@@ -19,7 +19,7 @@ in the project.
 the team will use in the project. 
 
  
-**General Items **
+**General Items**
 
 ============= 
 
