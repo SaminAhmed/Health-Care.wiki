@@ -17,6 +17,8 @@ Afsana Khandaker Taposhi; Id: 1821278042
 
 
 
+***
+
 
 **North South University**
 
@@ -313,3 +315,6 @@ I'd like to see my appointment list so that I can get confirmation
           4.      Usability: 
 *	The admin team will push updates and continue towards making the interface more user-friendly.
 
+# Appendix A
+## Glossary
+**SRS:** A software requirements specification (SRS) is a description of a software system to be developed. The software requirements specification lays out functional and non-functional requirements, and it may include a set of use cases that describe user interactions that the software must provide to the user for perfect interaction.
