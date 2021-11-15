@@ -24,6 +24,10 @@ Afsana Khandaker Taposhi; Id: 1821278042
 
 **Software Engineering (CSE - 327)**
 
+**Section: 4**
+
+**Group  : 8**
+
 **15 November 2021**
 
 # Revision History
@@ -127,7 +131,7 @@ Due to time constraints, managing project scope may be difficult, resulting in t
 | User |         |
 |:-----:|:-----:|
 | Doctor |After creating an account on our website he/she can sign in, can view his/her profile, can view appointments.|
-|Patient|He/she can also create an account on our website so that he/she can sign in, can view his/her profile, can  make a doctor’s appointment, from the appointment section he/she can select a specialist doctor and also there is a box where the patient can give his/her symptoms, can view the appointment.|
+|Patient| He/she can also create an account on our website so that he/she can sign in, can view his/her profile, can  make a doctor’s appointment, from the appointment section he/she can select a specialist doctor and also there is a box where the patient can give his/her symptoms, can view the appointment.|
 | Admin |Can add doctors, can view all the list of the doctors, can add receptionist, view all the list of the receptionist and can view all the appointments. Basically, the admin's job is to manage the system.|
 
 
