@@ -2,23 +2,36 @@ Software Requirements Specification
     for
 Health Care
 -------------------------------------
-Prepared by
+**Prepared by**
+
 Prity Chowdhury;          Id: 1821719042
+
 MD. SAMIN AHMED;          Id: 1821734042
-Pritthika Dhar;	              Id: 1813221042
+
+Pritthika Dhar;	          Id: 1813221042
+
 Md. Saidur Rahman Chy;    Id: 1812574042
+
 Afsana Khandaker Taposhi; Id: 1821278042
 
 
-North South University
-Software Engineering (CSE - 327)
-15 November 2021
-Revision History
-Revision	Date	Author(s)	Description
-1.0	22.07.2020	Abrar Sultan Hud	
-2.0	24.07.2020	Kazi Anik Islam	
-3.0	25.07.2020	Md. Shafayet Alam	
-4.0	26.07.2020	Md. Al - Amin
+
+
+
+**North South University**
+
+**Software Engineering (CSE - 327)**
+
+**15 November 2021**
+
+# Revision History
+| Revision |  Date |  Author(s)	|  Description  |
+|:--------:|:-----:|:----------:|:-------------:|
+|1.0|	13.11.2021|	Prity Chowdhury|	
+|2.0|	14.07.2021|	MD. SAMIN AHMED|	
+|3.0|	15.07.2021|	Md. Saidur Rahman Chy|	
+|4.0|	15.07.2021|	Pritthika Dhar|
+|5.0|	15.07.2021|	Afsana Khandaker Taposhi|
 	
 # Chapter 1
 
@@ -109,14 +122,11 @@ Due to time constraints, managing project scope may be difficult, resulting in t
 
 
 
-
-
- User
-	
-Doctor	After creating an account on our website he/she can sign in, can view his/her profile, can view appointments.
-	Patient
-	He/she can also create an account on our website so that he/she can sign in, can view his/her profile, can  make a doctor’s appointment, from the appointment section he/she can select a specialist doctor and also there is a box where the patient can give his/her symptoms, can view the appointment.
-Admin	Can add doctors, can view all the list of the doctors, can add receptionist, view all the list of the receptionist and can view all the appointments. Basically, the admin's job is to manage the system.
+| User |         |
+|:-----:|:-----:|
+| Doctor |After creating an account on our website he/she can sign in, can view his/her profile, can view appointments.|
+|Patient|He/she can also create an account on our website so that he/she can sign in, can view his/her profile, can  make a doctor’s appointment, from the appointment section he/she can select a specialist doctor and also there is a box where the patient can give his/her symptoms, can view the appointment.|
+| Admin |Can add doctors, can view all the list of the doctors, can add receptionist, view all the list of the receptionist and can view all the appointments. Basically, the admin's job is to manage the system.|
 
 
 **2.2     User Needs**
