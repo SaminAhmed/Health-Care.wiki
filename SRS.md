@@ -166,12 +166,12 @@ Patient: Patients can simply find out what kind of doctor they require. He or sh
 
 There are various limitations and risks associated with any project, which we must take into account if we are assure the final outcome of our project. The three most important limitations to keep
 in mind are: time, scope, and cost.
-1. 	Completing the entire project in such a short period of time is a challenge. Each step of the project must be completed by the specified deadlines, and the final deadline must be followed to as well. To achieve our objectives, we must be extremely conscientious about time
+1. Completing the entire project in such a short period of time is a challenge. Each step of the project must be completed by the specified deadlines, and the final deadline must be followed to as well. To achieve our objectives, we must be extremely conscientious about time
 management and hold regular meetings to split up the work equitably.
 
 2. 	The scope of our web application includes the precise objectives of our web application, the development process, features and functionalities, as well as the needed tasks we must perform in order to construct our application.
 
-3.      The cost of our project includes not only the cost of the resources, but also the fixed and variable expenses of various supplies, licensing, quality control, labor, and the financial impact exerted by our team members. However, we will encounter challenges in the design of the database system, the implementation of suitable API usage, and the design of complicated relational data dependencies that we will need to fix and handle as we go along the project timeline.
+3. The cost of our project includes not only the cost of the resources, but also the fixed and variable expenses of various supplies, licensing, quality control, labor, and the financial impact exerted by our team members. However, we will encounter challenges in the design of the database system, the implementation of suitable API usage, and the design of complicated relational data dependencies that we will need to fix and handle as we go along the project timeline.
 
 **2.5     Assumptions**
 
