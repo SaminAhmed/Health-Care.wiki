@@ -171,7 +171,7 @@ management and hold regular meetings to split up the work equitably.
 
 2. 	The scope of our web application includes the precise objectives of our web application, the development process, features and functionalities, as well as the needed tasks we must perform in order to construct our application.
 
-The cost of our project includes not only the cost of the resources, but also the fixed and variable expenses of various supplies, licensing, quality control, labor, and the financial impact exerted by our team members. However, we will encounter challenges in the design of the database system, the implementation of suitable API usage, and the design of complicated relational data dependencies that we will need to fix and handle as we go along the project timeline.
+3.      The cost of our project includes not only the cost of the resources, but also the fixed and variable expenses of various supplies, licensing, quality control, labor, and the financial impact exerted by our team members. However, we will encounter challenges in the design of the database system, the implementation of suitable API usage, and the design of complicated relational data dependencies that we will need to fix and handle as we go along the project timeline.
 
 **2.5     Assumptions**
 
@@ -200,8 +200,7 @@ The cost of our project includes not only the cost of the resources, but also th
 
 System Features:
 
-1.	As an admin
-I can manage this system so that the system can be run with proper management.
+1.	Admin can manage this system so that the system can be run with proper management.
  
    **Confirmation:**
 * 	Admin have to login with Gmail and password.
@@ -210,8 +209,7 @@ I can manage this system so that the system can be run with proper management.
 * 	Admin can view the appointments making by patients.  
 * 	Admin also have logout option.
 
-2.	As an admin
-I can add doctor with proper information so that the patients can get exact info about the doctors.
+2.	Admin can add doctor with proper information so that the patients can get exact info about the doctors.
  
    **Confirmation:**
 * 	Admin can add doctor’s full name.
@@ -221,8 +219,7 @@ I can add doctor with proper information so that the patients can get exact info
 * 	Admin can delete a doctor’s profile.
 * 	Also, he has the access to print the list of doctors.
 
-3.	As an admin
-I can add receptionist with proper information.
+3.	Admin can add receptionist with proper information.
  
    **Confirmation:**
 *	Admin can add receptionist ’s full name.
@@ -231,8 +228,7 @@ I can add receptionist with proper information.
 * 	Admin can add birthdate of the receptionist.
 * 	Admin can delete the information of a receptionist.
 
-4.	As an admin
-I have the access to see the appointments made by patients.
+4.	Admins have the access to see the appointments made by patients.
  
    **Confirmation:**
 * 	Admin can see the appointment information where he can see everything of an appointment.
@@ -240,24 +236,21 @@ I have the access to see the appointments made by patients.
 * 	Also, Admin can print the copy of appointment list. He has the access to print it into pdf format or excel.
 
 
-5.	As a user (patient/doctor)
-I must register my identity by creating profile in order to access all of the online application's features.
+5.	Users (patient/doctor) must register my identity by creating profile in order to access all of the online application's features.
  
    **Confirmation:**
 * 	Users(patients/doctors) must enter their name, email, password, repeat password, gender, blood group, birthdate, phone number, address.
 * 	Users can delete the existing profile.
 * 	For further login, he has to use this Gmail and password. 
 
-6.	As a patient,
-I need a separate profile as a result, I can manage information about myself. 
+6.	Patients need a separate profile as a result, I can manage information about myself. 
  
    **Confirmation:**
 * 	A patient can update information in their profile. 
 * 	A patient can change his email or password.
 
 
-7.	As a patient, 
-I'd like to see a list of doctors and make appointments.
+7.	Patients would like to see a list of doctors and make appointments.
  
    **Confirmation:**
 
@@ -267,22 +260,19 @@ I'd like to see a list of doctors and make appointments.
 * 	Users (patient) can add symptoms they are having. 
 * 	Users (patient) will have logout option.
 
-8.	As a patient, 
-I can want to know about the confirmation of my appointment.
+8.	Patients want to know about the confirmation of my appointment.
  
    **Confirmation:**
 * 	User(patient) can know whether the appoint is confirmed or not
 * 	User(patient) can view his current and previous appointments and also can cancel it. 
 
-9.	As a doctor,
-I'd like to see my separate profile so that I can make change.
+9.	Doctors would like to see my separate profile so that I can make change.
  
    **Confirmation:**
 * 	Doctors can update information in their profile. 
 * 	Doctors can change their email or password.
 
-10.	As a doctor,
-I'd like to see my appointment list so that I can get confirmation 
+10.	Doctors would like to see my appointment list so that I can get confirmation 
  
    **Confirmation:**
 * 	Doctor can see the appointment list.
