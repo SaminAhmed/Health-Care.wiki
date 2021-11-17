@@ -236,14 +236,14 @@ System Features:
 * 	Also, Admin can print the copy of appointment list. He has the access to print it into pdf format or excel.
 
 
-5.	Users (patient/doctor) must register my identity by creating profile in order to access all of the online application's features.
+5.	User (patient/doctor) must register his/her identity by creating profile in order to access all of the online application's features.
  
    **Confirmation:**
 * 	Users(patients/doctors) must enter their name, email, password, repeat password, gender, blood group, birthdate, phone number, address.
 * 	Users can delete the existing profile.
 * 	For further login, he has to use this Gmail and password. 
 
-6.	Patients need a separate profile as a result, I can manage information about myself. 
+6.	Patients need a separate profile as a result, he/she can manage information about himself/herself. 
  
    **Confirmation:**
 * 	A patient can update information in their profile. 
@@ -260,19 +260,19 @@ System Features:
 * 	Users (patient) can add symptoms they are having. 
 * 	Users (patient) will have logout option.
 
-8.	Patients want to know about the confirmation of my appointment.
+8.	Patients want to know about the confirmation of his/her appointment.
  
    **Confirmation:**
 * 	User(patient) can know whether the appoint is confirmed or not
 * 	User(patient) can view his current and previous appointments and also can cancel it. 
 
-9.	Doctors would like to see my separate profile so that I can make change.
+9.	Doctors would like to see  his/her separate profile so that he/she can make change.
  
    **Confirmation:**
 * 	Doctors can update information in their profile. 
 * 	Doctors can change their email or password.
 
-10.	Doctors would like to see my appointment list so that I can get confirmation 
+10.	Doctors would like to see  his/her appointment list so that he/she can get confirmation 
  
    **Confirmation:**
 * 	Doctor can see the appointment list.
@@ -306,9 +306,9 @@ System Features:
 *	System must be easily extendible.
 *	System must be able to cope with increasing load. 
 
-          4.      Usability: 
+          4. Usability: 
 *	The admin team will push updates and continue towards making the interface more user-friendly.
 
-# Appendix A
-## Glossary
-**SRS:** A software requirements specification (SRS) is a description of a software system to be developed. The software requirements specification lays out functional and non-functional requirements, and it may include a set of use cases that describe user interactions that the software must provide to the user for perfect interaction.
+# Appendix 
+
+**SRS:** A software requirements specification (SRS) is a document that describes the software system that will be produced. The software requirements specification puts out functional and non-functional requirements, as well as a collection of use cases that explain how the program should interact with the user for a flawless interaction.
