@@ -8,11 +8,11 @@
 
 # Decisions
 1.	Python is the programming language that has been chosen for this project.
-2.	Django has been chosen as a FrameWork for the project.
+2.	Django has been chosen as a Frame Work for the project.
 
 # Actions
 1.	Conducting at least two coding standards.
-2.	Creating two Documentation Tool.
+2.	Working with one or two Documentation Tool.
 
 | Action | Allocation team members | Deadline |
 |:------:|:-----------------------:|:--------:|
