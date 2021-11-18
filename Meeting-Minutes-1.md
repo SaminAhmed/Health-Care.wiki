@@ -1,6 +1,6 @@
 **Date/Location:** 18/11/2021, Google Meet
 
-**Attendees:** Prity Chowdhury (PRC), MD. SAMIN AHMED (SA), Pritthika Dhar(PHD), Md. Saidur Rahman Chy (SRC), Afsana Khandaker Taposhi (AT) 
+**Attendees:** Prity Chowdhury (PRC), MD. SAMIN AHMED (SA), Pritthika Dhar(PD), Md. Saidur Rahman Chy (SRC), Afsana Khandaker Taposhi (AT) 
 
 **Start Time:** 1.00am
 
@@ -17,5 +17,5 @@
 | Action | Allocation team members | Deadline |
 |:------:|:-----------------------:|:--------:|
 |Coding Standards| PRC, SA | 23/11/2021 |
-|Documentation Tool| PHD, SRC, AT | 23/11/2021 |
+|Documentation Tool| PD, SRC, AT | 23/11/2021 |
 
