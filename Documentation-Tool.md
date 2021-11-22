@@ -1,4 +1,4 @@
-# **Documentation:**
+
 
   # **Software Documentation:**
 Software documentation is an important component of every software. Effective documentation practices are essential to the software's success. The documentation must incorporate an interactive User Experience, information architecture, and an in-depth understanding of the audience.
@@ -43,7 +43,7 @@ For our documentation:
 
 •	We will follow this second attached to learn how to use the Sphinx documentation tool.
 
-# # **Source Code Documentation Example:**
+#  **Source Code Documentation Example:**
 
 
 **Source Code:**
