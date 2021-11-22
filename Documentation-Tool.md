@@ -1,4 +1,4 @@
-## # **Documentation:**
+# **Documentation:**
 
   # **Software Documentation:**
 Software documentation is an important component of every software. Effective documentation practices are essential to the software's success. The documentation must incorporate an interactive User Experience, information architecture, and an in-depth understanding of the audience.
