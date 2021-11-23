@@ -200,7 +200,9 @@ management and hold regular meetings to split up the work equitably.
 
 System Features:
 
-1.	Admin can manage this system so that the system can be run with proper management.
+1.	As an admin,
+I can manage this system so that the system can be run with proper management. 
+
  
    **Confirmation:**
 * 	Admin have to login with Gmail and password.
@@ -209,7 +211,9 @@ System Features:
 * 	Admin can view the appointments making by patients.  
 * 	Admin also have logout option.
 
-2.	Admin can add doctor with proper information so that the patients can get exact info about the doctors.
+2.	As an admin,
+I can add doctor with proper information so that the patients can get exact info about the doctors.
+
  
    **Confirmation:**
 * 	Admin can add doctor’s full name.
@@ -219,7 +223,9 @@ System Features:
 * 	Admin can delete a doctor’s profile.
 * 	Also, he has the access to print the list of doctors.
 
-3.	Admin can add receptionist with proper information.
+3.	As an admin,
+I can add receptionist with proper information.
+
  
    **Confirmation:**
 *	Admin can add receptionist ’s full name.
@@ -228,7 +234,9 @@ System Features:
 * 	Admin can add birthdate of the receptionist.
 * 	Admin can delete the information of a receptionist.
 
-4.	Admins have the access to see the appointments made by patients.
+4.	As an admin,
+I have the access to see the appointments made by patients.
+
  
    **Confirmation:**
 * 	Admin can see the appointment information where he can see everything of an appointment.
@@ -236,22 +244,26 @@ System Features:
 * 	Also, Admin can print the copy of appointment list. He has the access to print it into pdf format or excel.
 
 
-5.	User (patient/doctor) must register his/her identity by creating profile in order to access all of the online application's features.
- 
+5.	As a user (patient/doctor)
+I must register my identity by creating profile in order to access all of the online application's features.
+
    **Confirmation:**
 * 	Users(patients/doctors) must enter their name, email, password, repeat password, gender, blood group, birthdate, phone number, address.
 * 	Users can delete the existing profile.
 * 	For further login, he has to use this Gmail and password. 
 
-6.	Patients need a separate profile as a result, he/she can manage information about himself/herself. 
+6.	As a patient,
+I need a separate profile as a result, I can manage information about myself. 
+
  
    **Confirmation:**
 * 	A patient can update information in their profile. 
 * 	A patient can change his email or password.
 
 
-7.	Patients would like to see a list of doctors and make appointments.
- 
+7.	As a patient, 
+I'd like to see a list of doctors and make appointments.
+
    **Confirmation:**
 
 * 	Users (patient) can make appointments.
@@ -260,19 +272,24 @@ System Features:
 * 	Users (patient) can add symptoms they are having. 
 * 	Users (patient) will have logout option.
 
-8.	Patients want to know about the confirmation of his/her appointment.
+8.	As a patient, 
+I can want to know about the confirmation of my appointment.
+
  
    **Confirmation:**
 * 	User(patient) can know whether the appoint is confirmed or not
 * 	User(patient) can view his current and previous appointments and also can cancel it. 
 
-9.	Doctors would like to see  his/her separate profile so that he/she can make change.
- 
+9.	As a doctor,
+I'd like to see my separate profile so that I can make change.
+
    **Confirmation:**
 * 	Doctors can update information in their profile. 
 * 	Doctors can change their email or password.
 
-10.	Doctors would like to see  his/her appointment list so that he/she can get confirmation 
+10.	As a doctor,
+I'd like to see my appointment list so that I can get confirmation 
+
  
    **Confirmation:**
 * 	Doctor can see the appointment list.
