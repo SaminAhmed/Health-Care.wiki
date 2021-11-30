@@ -14,8 +14,8 @@
 
 
 # Actions
-1.      Conducting at least two coding standards.
-2.	Working with one or two Documentation Tool.
+* Conducting at least two coding standards.
+* Working with one or two Documentation Tool.
 
 | Action | Allocation team members | Deadline |
 |:------:|:-----------------------:|:--------:|
