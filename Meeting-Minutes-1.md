@@ -9,9 +9,6 @@
 # Decisions
 * Python is the programming language that has been chosen for this project.
 * Django has been chosen as a Frame Work for the project.
-* Python standard format for coding will be used as Coding standard for the project.(sample format is uploaded in slack and GitHub Wiki)
-* Documentation tool “Sphinx” is selected for the project.
-
 
 # Actions
 * Conducting at least two coding standards.
