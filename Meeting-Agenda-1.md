@@ -2,13 +2,18 @@ Date/Location: 18/11/2021, Google Meet
 
 **Information Updates**
 =============================
-1.	Everyone should be familiar using git, github wikis, Trello, and Slack.
-2.	We will be working on a project for the next two months.  
+* Everyone should be familiar using git, github wikis, Trello, and Slack.
+* We will be working on a project for the next two months.  
 
 **Decisions Needed**
 ================
-1.	Choosing the programming language that the team will use.
-2.	Determination of the frameworks to be used by the team during the project.
+* Choosing the programming language that the team will use.
+* Determination of the frameworks to be used by the team during the project.
+* Decision about the Coding Standard that the team will be using in the project.
+* Decision about the Documentation Tool that the team will use in the project.
+
+***
+
 
 **General Items**
 =============
