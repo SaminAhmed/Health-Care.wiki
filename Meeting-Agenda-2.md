@@ -6,7 +6,7 @@
 
 # Decisions Needed
 * Decision about the Use Cases that will be in the project.
-* Decision about Use case relationship; whether they will extend and include.
+* Decision about Use case relationship; whether they will extend, include or generalization.
 * Decision needed about the Scenario, Exception, Pre-Condition and Post Condition of the Uses Cases. 
 
 # General Items
