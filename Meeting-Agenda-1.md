@@ -9,8 +9,6 @@ Date/Location: 18/11/2021, Google Meet
 ================
 * Choosing the programming language that the team will use.
 * Determination of the frameworks to be used by the team during the project.
-* Decision about the Coding Standard that the team will be using in the project.
-* Decision about the Documentation Tool that the team will use in the project.
 
 ***
 
