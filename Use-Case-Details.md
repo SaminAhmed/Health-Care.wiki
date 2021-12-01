@@ -174,6 +174,33 @@
 2.	Unsuccessful: Patients are unable to mention symptoms due to network errors or excessive traffic.
 3.	Exception: If possible, remain on the same page.
 
+## Title: View Profile
+
+**Actor:** Doctor, patient
+
+**Scenario:**
+
+1.	Doctor can view his/her profile.
+2.	Patients can view his/her profile
+
+**Exception:**
+
+1.	Handling unregistered users & redirecting them to the register page.
+
+**Precondition:**
+
+1.	Doctors have a device with internet connectivity.
+2.	Patients have a device with internet connectivity.
+3.	Doctors are registered and logged in.
+4.	Users are registered and logged in.
+
+**Postcondition:**
+
+1.	Successful: Doctors, Patients can log in to the site.
+2.	Unsuccessful: Due to network error or internet connectivity users and doctors are unable to log in.
+3.	Exception: Redirect the unregistered users to the register page.
+
+
 
 
 ## Title: View Appointment Patients List
@@ -342,6 +369,32 @@
 1.	Successful: Admin has searched for the doctors.
 2.	Unsuccessful: As there is no name of doctors similar to the search, the doctor cannot be found.
 3.	Exception: Stay on the same page if possible.
+
+## Title: View all Appointments
+
+**Actor:** Admin
+
+**Scenario:**
+
+1.	Admin can view all the appointment lists of patients.
+2.	Admin can’t take action seeing the information if he wants.
+
+**Exception:**
+
+1.	Frequent data requests might cause the server to slow down.
+
+**Precondition:**
+
+1.	Admin has a device with internet connectivity.
+2.	Admin is logged in.
+3.	Make sure that patients made appointments.
+
+**Postcondition:**
+
+1.	Successful: Admin has viewed the list of appointments. 
+2.	Unsuccessful: As there is a network issue, the action cannot be done.
+3.	Exception: Stay on the same page if possible.
+
 
 
 
