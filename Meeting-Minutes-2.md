@@ -7,8 +7,9 @@
 **End Time:** 10.00pm
 
 # Decisions
-* The project's coding standard will be based on the Python standard format. An example format is available on GitHub Wiki.
-* "Sphinx" will be used as documentation tool. 
+* Approximately 17-18 Use Cases will be in the project.
+* Use Case relationships were decided whether they are extend or include. 
+* All use cases are divided among the members so that they can draft their user Interface. 
 
 # Actions
 * Complete Use case diagram.
