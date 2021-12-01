@@ -1,4 +1,4 @@
-## Title: Login
+## Title:  Login
 Actor: Doctor, patient, Admin
 Scenario:
 1.	Doctor can view the login page.
@@ -18,7 +18,7 @@ Precondition:
 2.	Unsuccessful: Due to network error or internet connectivity, users, doctors, hospitals are unable to log in.
 3.	Exception: Redirect the unregistered users to the register page.
 
-## Title: Make Appointment
+## Title:  Make Appointment
 Actor: Patient
 Scenario:
 1.	Patient can make an appointment by entering a name, age, email.
@@ -60,7 +60,7 @@ Postcondition:
 3.	Exception: If possible, remain on the same page.
 
 
-## Title: Search Suitable Doctor
+## Title:  Search Suitable Doctor
 Actor: Patient
 Scenario:
 1.	Patients can search for suitable doctors.
@@ -85,7 +85,7 @@ Postcondition:
 
 
 
-## Title: Search by Specialization
+## Title:  Search by Specialization
 Actor: Patient
 Scenario:
 1.	Patients can search for doctors by specialization. 
@@ -107,7 +107,7 @@ Postcondition:
 
 
 
-## Title: Mention Symptoms
+## Title:  Mention Symptoms
 Actor: Patient
 Scenario:
 1.	Patients have the opportunity to mention their symptoms.
@@ -127,7 +127,7 @@ Postcondition:
 
 
 
-## Title: View Appointment Patients List
+## Title:  View Appointment Patients List
 Actor: Doctor
 Scenario:
 1.	Doctors can check the list of successfully appointed patients. 
@@ -148,7 +148,7 @@ Postcondition:
 
 
 
-## Title: View the Symptoms
+## Title:  View the Symptoms
 Actor: Doctor, Admin
 Scenario:
 1.	Doctors, Admin both can check the symptoms of individual patients who are appointed.
@@ -169,7 +169,7 @@ Postcondition:
 3.	Exception: If possible, remain on the same page.
 
 
-## Title: Consultation with Patients 
+## Title:  Consultation with Patients 
 Actor: Doctor
 Scenario:
 1.	Doctors can browse a list of requests by kind of emergency to determine which patient to see first.
@@ -190,7 +190,7 @@ Postcondition:
 3.	Exception: Stay in the same page if possible.
 
 
-## Title: Add Doctor Information
+## Title:  Add Doctor Information
 Actor: Admin
 Scenario:
 1.	Admin goes to the page of adding doctors.
@@ -208,7 +208,7 @@ Postcondition:
 3.	Exception: Stay in the same page if possible.
 
 
-## Title: View Added Doctor list
+## Title:  View Added Doctor list
 Actor: Admin
 Scenario:
 1.	Admin can view the added doctor list.
@@ -225,7 +225,7 @@ Postcondition:
 2.	Unsuccessful: As there is no vacant post for new doctors, they cannot be added at this moment.
 3.	Exception: Stay in the same page if possible.
 
-## Title: Search the Doctor
+## Title:  Search the Doctor
 Actor: Admin
 Scenario:
 1.	Admin can search the doctor.
@@ -244,7 +244,7 @@ Postcondition:
 
 
 
-## Title: Delete Doctor
+## Title:  Delete Doctor
 Actor: Admin
 Scenario:
 1.	Admin has the option to delete a doctor from the server.
