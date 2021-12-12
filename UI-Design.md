@@ -47,7 +47,7 @@
 
 ## Add Receptionist Information
 
-![CamScanner 12-01-2021 13 29_1](https://user-images.githubusercontent.com/94394198/144193750-710c8555-550d-41d6-829a-5d5930911c8c.jpg)
+![](https://github.com/SaminAhmed/Health-Care/blob/main/wiki_images/UI_AddReciptionist.jpg)
 
 ## View Receptionist List
 
