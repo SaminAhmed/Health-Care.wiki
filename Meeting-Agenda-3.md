@@ -1,4 +1,4 @@
-Date/Location: 23-Dec-2020, Google Meet
+Date/Location: 23-Dec-2021, Google Meet
 # Information Updates
 * The next 15days, we are going to work on implementing the web based application.
 # Decisions Needed
