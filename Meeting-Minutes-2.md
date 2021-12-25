@@ -20,7 +20,7 @@
 |Use case Diagram |PD, SRC|30/11/2021|	
 |Use case Details |AT, PRC, SA|30/11/2021|	
 |Create a Draft UI Design for "Register" Use Case| PRC |30/11/2021|
-|Create a Draft UI Design for "Log In (Patient)" Use Case| SA |30/11/2021|
+|Create a Draft UI Design for "User Log In" Use Case| SA |30/11/2021|
 |Create a Draft UI Design for "View Patient Profile" Use Case| SA |30/11/2021|
 |Create a Draft UI Design for "Make Appointment" Use Case| SA |30/11/2021|
 |Create a Draft UI Design for "View Appointment List (Patient)" Use Case| PD |30/11/2021|
