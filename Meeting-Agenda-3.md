@@ -1,7 +1,7 @@
-Date/Location: 23-Dec-2021, Google Meet
+Date/Location: 27-Dec-2021, Google Meet
 # Information Updates
-* The next 15days, we are going to work on implementing the web based application.
+* The next 5days, we are going to work on implementing rest of the features.
 # Decisions Needed
-* Decision about the Unit Testing Tool that our team will be using the project.
+* Decision about the Unit Testing Tool that our team will be using in the project.
 # General Items
-* Each member should start working on coding for selected functions.
+* Each member should complete coding for selected functions.
