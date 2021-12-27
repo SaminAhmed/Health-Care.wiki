@@ -1,8 +1,8 @@
 Date/Location: 27-Dec-2021, Google Meet Attendees: Prity Chowdhury (PRC), MD. SAMIN AHMED (SA), Pritthika Dhar (PD), Md. Saidur Rahman Chy (SRC), Afsana Khandaker Taposhi (AT)
 
-Start Time: 10.00pm 
+Start Time: 11.15pm 
 
-End Time: 11.00pm
+End Time: 11.35pm
 # Decisions
 * Unit testing tool “PythonUnitTest” is selected for the project.
 # Actions
